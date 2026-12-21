@@ -1,0 +1,34 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="ru"><head><meta charset="UTF-8"><title>TORGOVKA GOLUBEY</title>
+<link rel="stylesheet" href="css/style2010.css?v=3">
+<script src="js/static_data.js?v=3"></script><script src="js/database.js?v=3"></script><script src="js/catalog_engine.js?v=3"></script><script src="js/downloads_engine.js?v=3"></script><script src="js/profile.js?v=3"></script><script src="js/prank.js?v=3"></script><script src="js/sidebar_engine.js?v=3"></script>
+</head><body><div class="w">
+<div class="tb"><b>Минск, Беларусь</b> | Магазин электроники 2010-х | <b>Android 2.x+ / Windows XP+</b></div>
+<div class="hd"><table width="100%"><tr><td width="170"><div class="hp"><img src="photos/header.jpg"></div></td><td width="240" align="right"><a href="TorgovkaGolubey.apk" class="apkbtn">Download APK (Android 2.0+)</a></td>
+<td><div class="logo">TORGOVKA <span>GOLUBEY</span></div><div class="sub">Онлайн-каталог телефонов, прошивок и ретро-электроники</div></td></tr></table></div>
+<div class="nb">
+<button class="nbtn active" id="b1" onclick="setCat(1)">Все</button>
+<button class="nbtn" id="b2" onclick="setCat(2)">Любимые</button>
+<button class="nbtn" id="b3" onclick="setCat(3)">Нелюбимые</button>
+<button class="nbtn" id="b4" onclick="setCat(4)">Планирую купить</button>
+<button class="nbtn" id="b5" onclick="setCat(5)">HTC</button>
+<button class="nbtn" id="b6" onclick="setCat(6)">Samsung</button>
+<button class="nbtn" id="b7" onclick="setCat(7)">Прошивки</button>
+<button class="nbtn" style="background:#cc0000;border-color:#ffcc00" onclick="triggerPrank()">Не открывай</button>
+<button class="nbtn" style="float:right;background:#1a497d;border-color:#fff" onclick="showProfile()">...</button>
+</div>
+<div class="tk"><marquee scrollamount="4">ДОБРО ПОЖАЛОВАТЬ В TORGOVKA GOLUBEY! Нажимайте на любую кнопку меню, чтобы открыть нужную страницу каталога!</marquee></div>
+<table width="100%" cellpadding="16"><tr><td width="240" valign="top">
+<div class="sb"><div class="st">Поиск</div><div class="sbody"><input type="text" id="q" onkeyup="renderCatalog()" placeholder="HD2, Wave, Leo..." style="width:92%;padding:8px;font-size:15px"></div></div>
+<div class="sb"><div class="st">Модули системы</div><div class="sbody" id="sideStats">Загрузка...</div></div>
+</td><td valign="top">
+<div id="planBox" class="planbox"><b style="font-size:20px;color:#995c00">Страница: Главные телефоны, которые планируются к покупке</b>
+<table class="rt"><tr><th>Модель</th><th>Цель / Прошивка</th><th>Бюджет</th><th>Куфар</th></tr>
+<tr><td><b>Huawei Mate 20 Pro</b></td><td>Камера Leica, 3D Face ID, живая АКБ</td><td>~250-280 BYN</td><td><a href="https://kufar.by" target="_blank" class="dlbtn">Найти</a></td></tr>
+<tr><td><b>Huawei P30 Pro</b></td><td>Перепрошивка на HarmonyOS, 5x зум</td><td>Цель 2027</td><td><a href="https://kufar.by" target="_blank" class="dlbtn">Найти</a></td></tr>
+<tr><td><b>Samsung Galaxy S3 (Red)</b></td><td>Бордовый корпус (Фрунзенский р-н)</td><td>~30 BYN</td><td><a href="https://kufar.by" target="_blank" class="dlbtn">Найти</a></td></tr>
+</table></div>
+<div id="list"></div>
+</td></tr></table>
+<div class="ft"><b>(c) 2010-2026 TORGOVKA GOLUBEY (PIGEONDIMA228)</b></div>
+</div></body></html>

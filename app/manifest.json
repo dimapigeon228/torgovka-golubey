@@ -1,0 +1,8 @@
+{
+  "name": "Торговка голубей — Электроника Онлайн 2010–2026",
+  "short_name": "Торговка голубей",
+  "start_url": "../index.html",
+  "display": "standalone",
+  "background_color": "#1a497d",
+  "theme_color": "#ff7b00"
+}
